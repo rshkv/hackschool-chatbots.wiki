@@ -1,24 +1,31 @@
 # Examples
 ## General
-For anything to work, you need an access token. Ask one of the helpers, they'll give you one.
-The base url for all requests is 
-> http://demo.hafas.de.
+### Access Token
+For anything to work, you need an access token. Ask one of the helpers, they'll give you one. Enter it in your [config.js](https://github.com/rshkv/vbb-bot/blob/master/config.js).
 
-So if you see a request url below, something like `/openapi/vbb-proxy/location.name?...`, think `http://demo.hafas.de/openapi/vbb-proxy/location.name?...`.
-
-
-## Getting the stops
-### Request
-Say you want a list of stops for a query '_rosenthaler_'. This is how you get it:
+### API
+[VBB](http://vbb.de) thankfully provided access to their API. We provided a node module in which we wrote a couple of functions that call the API for you. Before you do anything, make sure you follow the installation instructions (getting node and the packages). Once done, your good to go:
+```js
+var api = require('./api.js')
+api.getStations('rosenthaler')  // This returns a Promise
 ```
-/openapi/vbb-proxy/location.name?  // 'location.name' is the name of the service
-	input=rosenthaler&  // 'rosenthaler' is your input
-	format=json&  // this sets the format to 'json' (as opposed to xml)
-	accessId=ACCESS_TOKEN&  // put the access token here
-	type=S  // use 'S' to search for stations only
+
+### Promises
+JavaScript, asynchronous beauty it is, relies heavily on [Promises](https://spin.atomicobject.com/2016/02/16/how-javascript-promises-work/). We'll explain to you what those are. As a reminder, they work like this:
+```js
+api.getStations('rosenthaler')
+    .then(response => console.log(response))
+    .catch(error => console.error(error))
+```
+Calling `.then(responseHandler)` on a Promise will let the Promise know it should run the `responseHandler` function once it has your data. Calling `.catch(errorHandler)` lets the Promise know it should run the `errorHandler` function if anything goes wrong. You don't need `catch()`, but handling errors is good style 😎. 
+
+## Getting stops by searching the name
+### Request
+```js
+var query = 'rosenthaler'
+api.getStations(query)
 ```
 ### Response
-What you get is a _JS_ object as a _json_ file. It contains a property called __stopLocationOrCoordLocation__ whose value is an array that contains the stations.
 ```json
 {
   "stopLocationOrCoordLocation": [
