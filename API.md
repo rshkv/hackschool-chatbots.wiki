@@ -19,7 +19,8 @@ api.getStations('rosenthaler')
 ```
 Calling `.then(responseHandler)` on a Promise will let the Promise know it should run the `responseHandler` function once it has your data. Calling `.catch(errorHandler)` lets the Promise know it should run the `errorHandler` function if anything goes wrong. You don't need `catch()`, but handling errors is good style 😎. 
 
-## Getting stops by searching the name
+## Finding a stop
+You can find stops by searching their name:
 ### Request
 ```js
 var query = 'rosenthaler'
