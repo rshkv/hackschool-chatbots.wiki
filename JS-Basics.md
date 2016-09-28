@@ -61,13 +61,13 @@ hackschool.makesSense = false; // Assings false to the new (!) property 'makesSe
 ```
 The expressive power of objects comes once we nest objects and arrays inside each other.
 ```js
-var myFriends = [ // An array of objects
+var myFriends = [  // An array of objects
   {
     name: "Martha",
     year: 1989,
     // Objects can contain other arrays
     likes: ["Skittles", "M&M (the blue ones)"],
-      // And objects can contain other objects
+    // And objects can contain other objects
     favoriteBook: {
       title: "The Catcher in the Rye",
       year: 1951
@@ -88,3 +88,47 @@ To access values in nested objects we use familiar notation:
 myFriends[0].likes[0] // Returns 'Skittles'
 myFriends[0].favoriteBook.title // Return 'The Catcher...'
 ```
+
+## Manipulating values
+Most of programming is manipulating variables (_variable_). JS allows us to use the operator signs `+`, `-`, `*`, and `/` that behave different for different data types.
+```js
+1 + 1  // Returns 2
+5 * 5  // 25
+
+// With variables
+var twenny = 20;
+var five = 5;
+twenny / 2 // 10
+twenny / five // 4
+
+// Strings
+"Hello, " + "World" // 'Hello, World'
+"Number " + 5 // 'Number 5', but don't mix types, just don't
+```
+Two values combined via an operator form an _expression_ (as in "do this"). Expressions _return_ values. We can assign those 
+values to variables or use them in other expressions.
+```js
+var five = 2 + 2 + 1;  // Assigns 5 to variable five
+var price = 79.99;
+var fivePercentDiscount = (five / 100) * price;  // First calculate (five / 100), then multiplies that by price
+var meLike = "Bla" + "Bla" + "Bla";  // We can also combine strings
+```
+In addition, we have the following _comparison operators_:
+```js
+==  // equal to
+!=  // not equal to
+<   // less than
+>   // greater than
+<=  // less than or equal to
+>=  // greater than or equal to
+```
+They _compare_ values and return either true or false.
+```js
+true == false  // false
+2 < 2 + 1  // true
+3 >= 4 - 1 // true
+var imSaying = "hey";
+var youreSaying = "hey";
+youreSaying = imSaying  // true
+```
+Comparison operators unleash their power once we use them to direct the flow of our program.
