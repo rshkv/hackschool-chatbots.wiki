@@ -45,9 +45,9 @@ reallyAnything[6] // returns true (what?)
 If we have complex data, we use _objects_. 
 ```js
 var hackschool = {
-  topic: "JS & Chatbots",
-  instructors: ["Hendrik", "Willi"],
-  participants: 8
+  participants: 8, // Objects can contain numbers,
+  topic: "JS & Chatbots", // strings,
+  instructors: ["Hendrik", "Willi"] // arrays and more (further down)
 };
 ```
 Objects are denoted with curly brackets (`{ }`). They contain pairs of properties and values (e.g. _topic_ is a property, "JS & ..." is a value). A value can be any JS data type (including arrays). Property/value pairs are delimited by commas. 
