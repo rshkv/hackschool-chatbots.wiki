@@ -144,7 +144,7 @@ if (test) {
   // Do extraordinary things between the curly brackets
 }
 ```
-The `if () { }` statement looks at the expression in the `(`normal`)` brackets and checks its truth value. _If_`test` is `true`, the code in the `{`curly`}` brackets is run. If `test` is `false`, nothing happens.
+The `if () { }` statement looks at the expression in the `(`normal`)` brackets, in this case `test`, and checks its truth value. If `test` is `true`, the code in the `{`curly`}` brackets is run. If `test` is `false`, nothing happens.
 ```js
 var someNumber = 1;
 var willItChange = true;
