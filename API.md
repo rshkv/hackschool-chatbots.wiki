@@ -4,7 +4,7 @@
 For anything to work, you need an access token. Ask one of the helpers, they'll give you one. Enter it in your [config.js](https://github.com/rshkv/vbb-bot/blob/master/config.js).
 
 ### API
-[VBB](http://vbb.de) thankfully provided access to their API. We provided a node module in which we wrote a couple of functions that call the API for you. Before you do anything, make sure you follow the installation instructions (getting node and the packages). Once done, your good to go:
+[VBB](http://vbb.de) thankfully provided access to their API. We provided a node module in which we wrote a couple of functions that call the API for you. Before you do anything, make sure you follow the installation instructions (getting node and the packages). Once done, you're good to go:
 ```js
 var api = require('./api.js')
 api.getStations('rosenthaler')  // This returns a Promise
