@@ -162,12 +162,18 @@ The _For_ loop takes three expressions in the normal brackets:
 
 _For_ loops become very powerful when combined with arrays:
 ```js
-var emptyArray = [];
+var someArray = [];
 for (var i = 0; i < 1000000; i = i + 1) {
-  emptyArray.push(i);  // push() is a function (what?) that pushes a value into an array
+  someArray.push(i);  // push() is a function (what?) that pushes a value into an array
 }
-// emptyArray is not so empty anymore,
+// someArray is not so empty anymore,
 // but has a million values [0, 1, 2, 3, ..., 999998, 999999]
-emptyArray.length  // Returns 1000000
-```
+someArray.length  // Returns 1000000
 
+// Let's take the sum of all values in someArray
+var sum = 0;
+for (var i = 0; i < someArray.length; i = i + 1) {
+  sum = someArray[i];
+}
+sum // Returns 999999
+```
