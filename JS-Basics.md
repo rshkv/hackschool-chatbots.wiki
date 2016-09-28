@@ -50,7 +50,7 @@ var hackschool = {
   participants: 8
 };
 ```
-Objects are denoted with curly brackets (`{ }`). They contains pairs of properties and values (e.g., _topic_ is a property, "JS & ..." is a value). A value can be any JS data type (including Arrays). Property/value pairs are delimited by commas. 
+Objects are denoted with curly brackets (`{ }`). They contain pairs of properties and values (e.g., _topic_ is a property, "JS & ..." is a value). A value can be any JS data type (including Arrays). Property/value pairs are delimited by commas. 
 
 We access properties by writing our object's name, `.`, and then our property's name. We can also assign new properties after creating the object. 
 ```js
