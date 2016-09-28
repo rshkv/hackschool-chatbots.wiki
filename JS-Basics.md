@@ -86,4 +86,5 @@ var myFriends = [ // An array of objects
 To access values in nested objects we use familiar notation:
 ```js
 myFriends[0].likes[0] // Returns 'Skittles'
+myFriends[0].favoriteBook.title // Return 'The Catcher...'
 ```
