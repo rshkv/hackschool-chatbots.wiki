@@ -155,12 +155,12 @@ if (willItChange) {
 // someNumber is now 2
 ```
 
-The _For_ loop takes three expressions in the normal brackets:
+The for-loop takes three expressions in the normal brackets:
 1. The initial expression: It's evaluated once in the beginning.
 2. A test expression: It's evaluated before every loop. The code in the curly is only run if that test is `true`.
 3. A final expression: It's evaluated after every loop.
 
-_For_ loops become very powerful when combined with arrays:
+For loops become very powerful when combined with arrays:
 ```js
 var someArray = [];
 for (var i = 0; i < 1000000; i = i + 1) {
@@ -173,7 +173,60 @@ someArray.length  // Returns 1000000
 // Let's take the sum of all values in someArray
 var sum = 0;
 for (var i = 0; i < someArray.length; i = i + 1) {
-  sum = someArray[i];
+  sum = sum + someArray[i];
 }
-sum // Returns 999999
+sum // Returns 49999950000
+```
+## Functions
+Once you start doing things over and over it's also smart to capture program tasks in _functions_. Functions take values ( (called _arguments_), do something, and return another value.
+```js
+var someFunc = function (argument1, argument2, ...) {
+  // Do something with my arguments when the function is called
+  return someValue;
+};
+
+var square = function(a) {
+  return a * a;
+};
+```
+When defining a function, we name arguments in the normal brackets, and in the curly brackets describe what to do. If we want the code in a function to be run, we call the function with brackets and arguments:
+```js
+var five = 5;
+var fiveSquared = square(five);
+```
+Functions can also have their own variables.
+```js
+var addToThree = function(someValue) {
+  var three = 3;
+  return three + someValue;
+}
+
+var five = 5;
+var sum = addToThree(5);  // Sum is now 8
+three  // There is now 'three' (it's undefined), the variable is hidden inside the function
+```
+Functions can also be used by other functions:
+```js
+var sum = function(a, b) {
+  return a + b;
+}
+
+var addToThree = function (a) {
+  return sum(a, 3);
+}
+```
+And functions can take other functions - a very elegant thing in JavaScript. Let's look at the [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) function. Like the `length` property, every array has that function. `forEach` takes another function as argument and runs that function _for each_ element in the array.
+```
+// Let's take the sum of someArray from above again
+var sum = 0;
+var addToSum = function(a) {
+  sum = sum + a;
+};
+
+addToSum(2);  // sum is now 2
+addToSum(2);  // sum is now 4
+
+sum = 0;
+someArray.forEach(addToSum);  // Reads like natural language, right?
+// sum is now 49999950000
 ```
