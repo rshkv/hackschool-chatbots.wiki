@@ -35,3 +35,10 @@ We use hard brackets (`[ ]`) to indicate an array. Inside those brackets goes an
 // We can put in any value, variable, or even another array
 var reallyAnything = [0, 1, true, false, "Hackschool", [3, 4], isFun]
 ```
+(Throwing different types in an Array is not recommended!) To access a value in an array we use brackets and the position of that value in it (_Important: We count from 0_).
+```js
+reallyAnything[0] // returns 0
+reallyAnything[4] // returns "Hackschool"
+reallyAnything[5] // returns [3 , 4]
+reallyAnything[6] // returns true (what?)
+```
