@@ -1,6 +1,7 @@
+# Introduction
 Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
 
-# References
+## References
 This is an overview of references you should check out whenever you need help.
 * It would be shameless not to name [Google](www.google.com). Most questions you have, somebody else had before. <br> Queries like _js split sentence in words_ do the job (note the _js_).
 * Chances are high Google will point you to [StackOverflow](www.stackoverflow.com), a big, popular, live-saving Q&A website 
@@ -14,7 +15,7 @@ Normally, you write JavaScript in a text file and then load that file in your br
 ![JS Console](https://www.dropbox.com/s/y09hmd73de5bccy/console.png?dl=1)
 
 
-## Variables and values
+# Variables and values
 Variables store all kinds of values. 
 ```js
 var participants = 5; // Declares a variable named 'participants' and assigns the number '5' to it
@@ -139,8 +140,11 @@ youreSaying = imSaying  // true
 ```
 Comparison operators unleash their power once we use them to direct the flow of our program.
 
-## Directing flow
-Whenever your code has to make a decision or repeat things, you have to rely on _control structures_ (structures to control program flow). To decide, use the _if_ statement:
+# Directing flow
+Whenever your code has to make a decision or repeat things, you have to rely on _control structures_ (structures to control program flow). 
+
+## If statement
+To decide, use the _if_ statement:
 ```js
 if (test) {
   // Do extraordinary things between the curly brackets
@@ -155,7 +159,10 @@ if (willItChange) {
 }
 // someNumber is now 2
 ```
+### Else and else if
+TODO
 
+## For loops
 The for-loop takes three expressions in the normal brackets:
 1. The initial expression: It's evaluated once in the beginning.
 2. A test expression: It's evaluated before every loop. The code in the curly is only run if that test is `true`.
