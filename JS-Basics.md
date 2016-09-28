@@ -94,7 +94,7 @@ Most of programming is manipulating variables (_variable_). JS allows us to use 
 5 * 5  // 25
 
 // With variables
-var twenny = 20;
+var twenty = 20;
 var five = 5;
 twenny / 2 // 10
 twenny / five // 4
