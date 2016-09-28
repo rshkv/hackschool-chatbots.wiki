@@ -1,4 +1,3 @@
-# JavaScript Basics
 Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
 
 ## References
@@ -104,6 +103,12 @@ twenny / five // 4
 // Strings
 "Hello, " + "World" // 'Hello, World'
 "Number " + 5 // 'Number 5', but don't mix types, just don't
+
+// Truth values (AND, and OR)
+true && true  // true
+true && false  // false
+true || false  // true
+false || false  // false
 ```
 Two values combined via an operator form an _expression_ (as in "do this"). Expressions _return_ values. We can assign those 
 values to variables or use them in other expressions.
@@ -132,3 +137,20 @@ var youreSaying = "hey";
 youreSaying = imSaying  // true
 ```
 Comparison operators unleash their power once we use them to direct the flow of our program.
+
+## Directing flow
+Whenever your code has to make a decision or repeat things, you have to rely on _control structures_ (structures to control program flow). To decide, use the _if_ statement:
+```js
+if (test) {
+  // Do extraordinary things between the curly brackets
+}
+```
+The `if () { }` statement looks in the `(`normal`)` brackets and checks the truth value in `test`. If `test` is `true`, the code in the `{`curly`}` brackets is run. If `test` is `false`, nothing happens.
+```js
+var someNumber = 1;
+var willItChange = true;
+if (willItChange) {
+  someNumber = 2;
+}
+// someNumber is now 2
+```
