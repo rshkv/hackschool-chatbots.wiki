@@ -57,7 +57,7 @@ We access properties by writing our object's name, `.`, and then our property's 
 hackschool.topic  // Returns 'JS & Chatbots'
 hackschool.makesSense = false; // Assings false to the new (!) property 'makesSense'
 ```
-The expressive power of objects comes once we nest objects and arrays inside each other.
+The expressive power of objects is clear once we nest objects and arrays inside each other.
 ```js
 var myFriends = [  // An array of objects
   {
