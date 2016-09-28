@@ -63,9 +63,9 @@ var myFriends = [  // An array of objects
   {
     name: "Martha",
     year: 1989,
-    // Objects can contain other arrays
+    // Objects can contain arrays
     likes: ["Skittles", "M&M (the blue ones)"],
-    // And objects can contain other objects
+    // And objects can also contain other objects
     favoriteBook: {
       title: "The Catcher in the Rye",
       year: 1951
