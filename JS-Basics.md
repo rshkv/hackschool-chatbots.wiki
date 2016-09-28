@@ -114,7 +114,7 @@ values to variables or use them in other expressions.
 ```js
 var five = 2 + 2 + 1;  // Assigns 5 to variable five
 var price = 79.99;
-var fivePercentDiscount = (five / 100) * price;  // First calculate (five / 100), then multiplies that by price
+var fivePercentDiscount = (five / 100) * price;  // First calculates (five / 100), then multiplies that by price
 var meLike = "Bla" + "Bla" + "Bla";  // We can also combine strings
 ```
 In addition, we have the following _comparison operators_:
