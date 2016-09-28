@@ -28,7 +28,7 @@ Arrays are sequences of values.
 ```js
 var someNumbers = [0, 1, 2, 3, 4, 5];
 ```
-We use hard brackets (`[ ]`) to indicate an array. Inside those brackets goes any value or variable and each one is delimited by a comma.
+We use square brackets (`[ ]`) to indicate an array. Inside those brackets goes any value or variable and each one is delimited by a comma.
 ```js
 // We can put in any value, variable, or even another array
 var reallyAnything = [0, 1, true, false, "Hackschool", [3, 4], isFun]
