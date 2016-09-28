@@ -103,7 +103,7 @@ twenty / five // 4
 "Hello, " + "World" // 'Hello, World'
 "Number " + 5 // 'Number 5', but don't mix types, it only adds confusion
 
-// Truth values (AND, and OR)
+// Truth values (AND and OR)
 true && true  // true
 true && false  // false
 true || false  // true
