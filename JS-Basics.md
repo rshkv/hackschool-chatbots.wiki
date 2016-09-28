@@ -1,5 +1,5 @@
 # JavaScript Basics
-Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript. We will discuss the code examples given here. If you get stuck or need a reminder, look here.
+Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
 
 ## References
 This is an overview of references you should check out whenever you need help.
@@ -15,7 +15,7 @@ Normally, you write JavaScript in a text file and then load that file in your br
 
 
 ## Variables and values
-Variable store all kinds of values. 
+Variables store all kinds of values. 
 ```js
 var participants = 5; // Declares a variable named 'winners' and assigns the number '2' to it
 var name = "Hackschool"; // Here we assign a string of characters 'H-a-c-...' to the variable
@@ -23,7 +23,7 @@ var name = "Hackschool"; // Here we assign a string of characters 'H-a-c-...' to
 var isFun; // This only declares a variable
 isFun = true; // And this assigns a truth value to the variable
 ```
-We _declare_ a variable with `var`. We give it a name and then _assign_ (using `=`) any of the JavaScript datatypes (numbers, strings, truth values, arrays, and objects).
+We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects).
 
 ## Arrays
 Arrays are sequences of values.
@@ -41,4 +41,49 @@ reallyAnything[0] // returns 0
 reallyAnything[4] // returns "Hackschool"
 reallyAnything[5] // returns [3 , 4]
 reallyAnything[6] // returns true (what?)
+```
+
+## Objects
+If we have complex data, we use _objects_. 
+```js
+var hackschool = {
+  topic: "JS & Chatbots",
+  instructors: ["Hendrik", "Willi"],
+  participants: 8
+};
+```
+Objects are denoted with curly brackets (`{ }`). They contains pairs of properties and values (e.g., _topic_ is a property, "JS & ..." is a value). A value can be any JS data type (including Arrays). Property/value pairs are delimited by commas. 
+
+We access properties by writing our object's name, `.`, and then our property's name. We can also assign new properties after creating the object. 
+```js
+hackschool.topic  // Returns 'JS & Chatbots'
+hackschool.makesSense = false; // Assings false to the new (!) property 'makesSense'
+```
+The expressive power of objects comes once we nest objects and arrays inside each other.
+```js
+var myFriends = [ // An array of objects
+  {
+    name: "Martha",
+    year: 1989,
+    // Objects can contain other arrays
+    likes: ["Skittles", "M&M's (the blue ones)"]
+      // And objects can contain other objects
+    favoriteBook: {
+      title: "The Catcher in the Rye",
+      year: 1951
+    }
+  }, {
+    name: "McLovin",
+    year: 1995,
+    likes: ["Cats", "Dogs"],
+    favoriteBook: {
+      title: "You Don't Know JS: Up & Going",
+      year: 2015
+    }
+  }
+];
+```
+To access values in nested objects we use familiar notation:
+```js
+myFriends[0].likes[0] // Returns 'Skittles'
 ```
