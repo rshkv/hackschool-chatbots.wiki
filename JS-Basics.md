@@ -9,7 +9,7 @@ for coders. Don't user their search, Google does that better.
 * Also check out this short but sufficient [Cheat Sheet](http://marijnhaverbeke.nl/js-cheatsheet.html).
 * Normally, you write JavaScript in a text file and then load that file in your browser or use another environment like _Node.js_. We will, too. But for a quick start, you can run JavaScript directly in your browser. Open any [website](https://en.wikipedia.org/wiki/JavaScript). In Chrome, go to __View → JavaScript Console__. In Safari, go to __Preferences → Advanced__ and make sure "_Show develop menu in menu bar_" is activated. Then go to __Develop → Show Error Console__. You'll see something like this:
 
-![JS Console](https://www.dropbox.com/s/y09hmd73de5bccy/console.png?dl=1).
+![JS Console](https://www.dropbox.com/s/y09hmd73de5bccy/console.png?dl=1)
 
 
 ## Variables and values
