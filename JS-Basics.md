@@ -164,9 +164,10 @@ _For_ loops become very powerful when combined with arrays:
 ```js
 var emptyArray = [];
 for (var i = 0; i < 1000000; i = i + 1) {
-  emptyArray.push(i);
+  emptyArray.push(i);  // push() is a function (what?) that pushes a value into an array
 }
-// emptyArray is not so empty anymore, but has a million values [0, 1, 2, 3, ..., 999998, 999999]
+// emptyArray is not so empty anymore,
+// but has a million values [0, 1, 2, 3, ..., 999998, 999999]
 emptyArray.length  // Returns 1000000
 ```
 
