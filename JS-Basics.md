@@ -15,11 +15,11 @@ for coders. Don't user their search, Google does that better.
 ## Variables and values
 Variables store all kinds of values. 
 ```js
-var participants = 5; // Declares a variable named 'winners' and assigns the number '2' to it
+var participants = 5; // Declares a variable named 'participants' and assigns the number '5' to it
 var name = "Hackschool"; // Here we assign a string of characters 'H-a-c-...' to the variable
 
 var isFun; // This only declares a variable
-isFun = true; // And this assigns a truth value to the variable
+isFun = true; // And this assigns a truth value to the variable (initialization)
 ```
 We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects).
 
