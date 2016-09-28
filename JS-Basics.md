@@ -154,3 +154,19 @@ if (willItChange) {
 }
 // someNumber is now 2
 ```
+
+The _For_ loop takes three expressions in the normal brackets:
+1. The initial expression: It's evaluated once in the beginning.
+2. A test expression: It's evaluated before every loop. The code in the curly is only run if that test is `true`.
+3. A final expression: It's evaluated after every loop.
+
+_For_ loops become very powerful when combined with arrays:
+```js
+var emptyArray = [];
+for (var i = 0; i < 1000000; i = i + 1) {
+  emptyArray.push(i);
+}
+// emptyArray is not so empty anymore, but has a million values [0, 1, 2, 3, ..., 999998, 999999]
+emptyArray.length  // Returns 1000000
+```
+
