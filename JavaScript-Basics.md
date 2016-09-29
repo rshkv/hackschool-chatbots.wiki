@@ -1,6 +1,3 @@
-# Introduction
-Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
-
 ## References
 This is an overview of references you should check out whenever you need help.
 * It would be shameless not to name [Google](www.google.com). Most questions you have, somebody else had before. <br> Queries like _js split sentence in words_ do the job (note the _js_).
