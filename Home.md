@@ -1,1 +1,1 @@
-Welcome to the vbb-bot wiki!
+Welcome to our Hackschool! This wiki is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
