@@ -164,8 +164,11 @@ TODO
 
 ## For loops
 The for-loop takes three expressions in the normal brackets:
+
 1. The initial expression: It's evaluated once in the beginning.
+
 2. A test expression: It's evaluated before every loop. The code in the curly is only run if that test is `true`.
+
 3. A final expression: It's evaluated after every loop.
 
 For loops become very powerful when combined with arrays:
