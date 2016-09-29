@@ -226,7 +226,7 @@ var addToThree = function (a) {
   return sum(a, 3);
 }
 ```
-And functions can take other functions - a very elegant thing in JavaScript. Let's look at the [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) function: Like the `length` property, every array has that function. `forEach` takes another function as argument and runs that function _for each_ element in the array.
+And functions can take other functions as arguments - a very elegant thing in JavaScript. Let's look at the [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) function: Like the `length` property, every array has that function. `forEach` takes another function as argument and runs that function _for each_ element in the array.
 ```js
 // Let's take the sum of someArray from above again
 var sum = 0;
