@@ -189,7 +189,7 @@ for (var i = 0; i < someArray.length; i = i + 1) {
 sum // Returns 49999950000
 ```
 ## Functions
-Once you start doing things over and over it's also smart to capture program tasks in _functions_. Functions take values ( (called _arguments_), do something, and return another value.
+Once you start doing things over and over it's also smart to capture program tasks in _functions_. Functions take values (called _arguments_), do something, and return another value.
 ```js
 var someFunc = function (argument1, argument2, ...) {
   // Do something with my arguments when the function is called
@@ -203,7 +203,7 @@ var square = function(a) {
 When defining a function, we name arguments in the normal brackets, and in the curly brackets describe what to do. If we want the code in a function to be run, we call the function with brackets and arguments:
 ```js
 var five = 5;
-var fiveSquared = square(five); // 25 using the definition from above
+var fiveSquared = square(five); // 25, using the definition from above
 ```
 Functions can also have their own variables.
 ```js
