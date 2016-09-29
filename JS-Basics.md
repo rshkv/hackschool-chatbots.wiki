@@ -43,6 +43,11 @@ reallyAnything[4] // returns "Hackschool"
 reallyAnything[5] // returns [3 , 4]
 reallyAnything[6] // returns true (what?)
 ```
+Strings, as they are _characters stringed together_, a little like arrays. We can here too access single characters with square brackets:
+```js
+var someString = "Hello, World!";
+someString[1] // return "e"
+```
 
 ## Objects
 If we have complex data, we use _objects_. 
@@ -226,7 +231,7 @@ var addToThree = function (a) {
   return sum(a, 3);
 }
 ```
-And functions can take other functions as arguments - a very elegant thing in JavaScript. Let's look at the [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) function: Like the `length` property, every array has that function. `forEach` takes another function as argument and runs that function _for each_ element in the array.
+And functions are types like every other and can be passed to other languages as argument - a very elegant thing in JavaScript. Let's look at the [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) function: Like the `length` property, every array has that function. `forEach` takes another function as argument and runs that function _for each_ element in the array.
 ```js
 // Let's take the sum of someArray from above again
 var sum = 0;
@@ -240,4 +245,25 @@ addToSum(2);  // sum is now 4
 sum = 0;
 someArray.forEach(addToSum);  // Reads like natural language, right?
 // sum is now 49999950000
+
+// This does the same:
+sum = 0;
+for (var i = 0; i < someArray.length; i = i + 1) {
+  addToSum(someArray[i]);
+}
 ```
+`addToSum` takes one argument `a` (a number that is added to `sum`). `forEach` fills that argument for us. It calls `addToSum` for every element in the array and passes each element as argument to `addToSum`. 
+
+Because functions are normal types, they can also be used as values in objects:
+```js
+// Console is actually actually just an object that contains functions
+typeof console // Returns "object"
+var console = {
+  log: function (...) {
+    // Print to console
+  }
+}
+console.log('Does this make sense?');
+```
+
+When we define functions inside of objects, we might want to manipulate values that are contained in that object.
