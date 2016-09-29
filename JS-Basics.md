@@ -203,7 +203,7 @@ var square = function(a) {
 When defining a function, we name arguments in the normal brackets, and in the curly brackets describe what to do. If we want the code in a function to be run, we call the function with brackets and arguments:
 ```js
 var five = 5;
-var fiveSquared = square(five);
+var fiveSquared = square(five); // 25 using the definition from above
 ```
 Functions can also have their own variables.
 ```js
