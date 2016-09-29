@@ -161,8 +161,6 @@ if (willItChange) {
 }
 // someNumber is now 2
 ```
-### Else and else if
-TODO
 
 ## For loops
 The for-loop takes three expressions in the normal brackets:
