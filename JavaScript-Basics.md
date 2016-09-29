@@ -1,4 +1,4 @@
-## References
+# References
 This is an overview of references you should check out whenever you need help.
 * It would be shameless not to name [Google](www.google.com). Most questions you have, somebody else had before. <br> Queries like _js split sentence in words_ do the job (note the _js_).
 * Chances are high Google will point you to [StackOverflow](www.stackoverflow.com), a big, popular, live-saving Q&A website 
@@ -6,7 +6,7 @@ for coders. Don't user their search, Google does that better.
 * If Google, doesn't point you to StackOverflow, it might point you to the [official JavaScript documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 * Also check out this short but sufficient [Cheat Sheet](http://marijnhaverbeke.nl/js-cheatsheet.html).
 
-## Hello, Console!
+# Hello, Console!
 Normally, you write JavaScript in a text file and then load that file in your browser or use another environment like _Node.js_. We will, too. But for a quick start, you can run JavaScript directly in your browser. Open any [website](https://en.wikipedia.org/wiki/JavaScript). In Chrome, go to __View → JavaScript Console__. In Safari, go to __Preferences → Advanced__ and make sure "_Show develop menu in menu bar_" is activated. Then go to __Develop → Show Error Console__. You'll see something like this:
 
 ![JS Console](https://www.dropbox.com/s/y09hmd73de5bccy/console.png?dl=1)
@@ -23,7 +23,7 @@ isFun = true; // And this assigns a truth value to the variable (initialization)
 ```
 We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects).
 
-## Arrays
+# Arrays
 Arrays are sequences of values.
 ```js
 var someNumbers = [0, 1, 2, 3, 4, 5];
@@ -46,7 +46,7 @@ var someString = "Hello, World!";
 someString[1] // return "e"
 ```
 
-## Objects
+# Objects
 If we have complex data, we use _objects_. 
 ```js
 var hackschool = {
@@ -92,7 +92,7 @@ myFriends[0].likes[0] // Returns 'Skittles'
 myFriends[0].favoriteBook.title // Return 'The Catcher...'
 ```
 
-## Manipulating values
+# Manipulating values
 Most of programming is manipulating variables (_variable_). JS allows us to use the operator signs `+`, `-`, `*`, and `/` that behave different for different data types.
 ```js
 1 + 1  // Returns 2
@@ -145,7 +145,7 @@ Comparison operators unleash their power once we use them to direct the flow of 
 # Directing flow
 Whenever your code has to make a decision or repeat things, you have to rely on _control structures_ (structures to control program flow). 
 
-## If statement
+# If statement
 To decide, use the _if_ statement:
 ```js
 if (test) {
@@ -164,7 +164,7 @@ if (willItChange) {
 ### Else and else if
 TODO
 
-## For loops
+# For loops
 The for-loop takes three expressions in the normal brackets:
 
 1. The initial expression: It's evaluated once in the beginning.
@@ -190,7 +190,7 @@ for (var i = 0; i < someArray.length; i = i + 1) {
 }
 sum // Returns 49999950000
 ```
-## Functions
+# Functions
 Once you start doing things over and over it's also smart to capture program tasks in _functions_. Functions take values (called _arguments_), do something, and return another value.
 ```js
 var someFunc = function (argument1, argument2, ...) {
@@ -267,7 +267,7 @@ When we define functions inside of objects, we might want to manipulate values t
 # Introduction
 Welcome to our Hackschool! This wiki entry is meant to accompany our introduction to JavaScript (JS). We will discuss the code examples given here. If you get stuck or need a reminder, look here.
 
-## References
+# References
 This is an overview of references you should check out whenever you need help.
 * It would be shameless not to name [Google](www.google.com). Most questions you have, somebody else had before. <br> Queries like _js split sentence in words_ do the job (note the _js_).
 * Chances are high Google will point you to [StackOverflow](www.stackoverflow.com), a big, popular, live-saving Q&A website 
@@ -275,7 +275,7 @@ for coders. Don't user their search, Google does that better.
 * If Google, doesn't point you to StackOverflow, it might point you to the [official JavaScript documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 * Also check out this short but sufficient [Cheat Sheet](http://marijnhaverbeke.nl/js-cheatsheet.html).
 
-## Hello, Console!
+# Hello, Console!
 Normally, you write JavaScript in a text file and then load that file in your browser or use another environment like _Node.js_. We will, too. But for a quick start, you can run JavaScript directly in your browser. Open any [website](https://en.wikipedia.org/wiki/JavaScript). In Chrome, go to __View → JavaScript Console__. In Safari, go to __Preferences → Advanced__ and make sure "_Show develop menu in menu bar_" is activated. Then go to __Develop → Show Error Console__. You'll see something like this:
 
 ![JS Console](https://www.dropbox.com/s/y09hmd73de5bccy/console.png?dl=1)
@@ -292,7 +292,7 @@ isFun = true; // And this assigns a truth value to the variable (initialization)
 ```
 We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects).
 
-## Arrays
+# Arrays
 Arrays are sequences of values.
 ```js
 var someNumbers = [0, 1, 2, 3, 4, 5];
@@ -315,7 +315,7 @@ var someString = "Hello, World!";
 someString[1] // return "e"
 ```
 
-## Objects
+# Objects
 If we have complex data, we use _objects_. 
 ```js
 var hackschool = {
@@ -361,7 +361,7 @@ myFriends[0].likes[0] // Returns 'Skittles'
 myFriends[0].favoriteBook.title // Return 'The Catcher...'
 ```
 
-## Manipulating values
+# Manipulating values
 Most of programming is manipulating variables (_variable_). JS allows us to use the operator signs `+`, `-`, `*`, and `/` that behave different for different data types.
 ```js
 1 + 1  // Returns 2
@@ -414,7 +414,7 @@ Comparison operators unleash their power once we use them to direct the flow of 
 # Directing flow
 Whenever your code has to make a decision or repeat things, you have to rely on _control structures_ (structures to control program flow). 
 
-## If statement
+# If statement
 To decide, use the _if_ statement:
 ```js
 if (test) {
@@ -430,10 +430,10 @@ if (willItChange) {
 }
 // someNumber is now 2
 ```
-### Else and else if
+## Else and else if
 TODO
 
-## For loops
+# For loops
 The for-loop takes three expressions in the normal brackets:
 
 1. The initial expression: It's evaluated once in the beginning.
@@ -459,7 +459,7 @@ for (var i = 0; i < someArray.length; i = i + 1) {
 }
 sum // Returns 49999950000
 ```
-## Functions
+# Functions
 Once you start doing things over and over it's also smart to capture program tasks in _functions_. Functions take values (called _arguments_), do something, and return another value.
 ```js
 var someFunc = function (argument1, argument2, ...) {
