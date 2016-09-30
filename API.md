@@ -9,7 +9,7 @@ var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/"  // baseUrl
 + "?" // seperator
 // Url parameters
 + "format=json&"
-+ "input=innsbrucker&"
++ "input=rosenthaler&"
 + "accessId=ACCESSID&"
 + "type=S&";
 ```
