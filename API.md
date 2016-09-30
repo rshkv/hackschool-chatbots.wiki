@@ -9,8 +9,8 @@ var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/"
 // serviceName       separator
 + "location.name" + "?"
 // Url parameters
-+ "format=json&"
 + "input=rosenthaler&"
++ "format=json&"
 + "accessId=ACCESSID&"
 + "type=S&";
 ```
