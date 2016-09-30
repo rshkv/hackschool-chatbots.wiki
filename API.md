@@ -4,10 +4,14 @@ For anything to work, you need an access id. You'll get it by solving a challeng
 
 ## URL Structure
 ```js
-//                baseUrl                                  +  serviceName
-var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/" + "location.name" 
-//       urlParameters
-+ "?" + "format=json&input=innsbrucker&accessId=ACCESSID&type=S&";
+var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/"  // baseUrl
++ "location.name"  // serviceName
++ "?" // seperator
+// Url parameters
++ "format=json&"
++ "input=innsbrucker&"
++ "accessId=ACCESSID&"
++ "type=S&";
 ```
 
 ## API
