@@ -1,7 +1,20 @@
-# Examples
-## General
-### Access Token
-For anything to work, you need an access token. Ask one of the helpers, they'll give you one. Enter it in your [config.js](https://github.com/rshkv/vbb-bot/blob/master/config.js).
+# General
+## Access Id
+For anything to work, you need an access id. You'll get it by solving a challenge we'll do in the hackschool. We're not allowed to publish it, so you'll see `ACCESSID` in all the examples here. Always replace it with the real id.
+
+## URL Structure
+```js
+baseUrl + serviceName + urlParameters
+```
+For example:
+```js
+//                baseUrl                                  +  serviceName
+var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/" + "location.name" 
+// urlParameters
++ "?" + "format=json&input=innsbrucker&accessId=ACCESSID&type=S";
+```
+## Example URLs
+ 
 
 ### API
 [VBB](http://vbb.de) thankfully provided access to their API. We provided a node module in which we wrote a couple of functions that call the API for you. Before you do anything, make sure you follow the installation instructions (getting node and the packages). Once done, you're good to go:
