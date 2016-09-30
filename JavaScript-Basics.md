@@ -21,7 +21,9 @@ var name = "Hackschool"; // Here we assign a string of characters 'H-a-c-...' to
 var isFun; // This only declares a variable
 isFun = true; // And this assigns a truth value to the variable (initialization)
 ```
-We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects).
+We _declare_ a variable with `var`, we give it a name, and then _assign_ (using `=`) any of the JavaScript data types (numbers, strings, truth values, arrays, and objects). 
+
+By the way, the stuff after `//` are comments. They don't affect the code, but they help explain it. It's good style to use them, because other people (or even your future self) might be confused by what you wrote. Multiline comments start with `/*` and end with `*/`.
 
 # Arrays
 Arrays are sequences of values.
