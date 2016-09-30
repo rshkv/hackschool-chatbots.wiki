@@ -24,7 +24,7 @@ npm install botbuilder
 
 in the command line and wait for the installations to finish.
 
-## Configuring sublime
+## Configuring Sublime
 We recommend using [Sublime](https://www.sublimetext.com/3) as your editor. When you have downloaded and installed it, you can set it up in such a way that it can run your code. Goto __Tools -> Build System -> New Build System...__ and write
 ```
 {
