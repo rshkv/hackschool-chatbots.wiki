@@ -11,9 +11,9 @@ var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/" + "location.name"
 ```
 
 ## API
-[VBB](http://vbb.de) thankfully provided access to their API. We're going to build a little function to use it. Note, that `queryString` is a function that you will write yourself.
+[VBB](http://vbb.de) thankfully provided access to their API. You can find the documentation [here](https://www.dropbox.com/s/9imv4dzkvan3qe7/HAFAS_ReST_Interface_v.1.21.pdf?dl=1). We're going to build a little function to use it. Note, that `queryString` is a function that you will write yourself.
 ```js
-var fetchData = exports.fetchData = function(service, parameters, callback) {
+var fetchData = function(service, parameters, callback) {
   // Build the request URL
   var url = baseUrl + service + "?" + queryString(parameters);
   // Request the URL
@@ -32,19 +32,7 @@ var fetchData = exports.fetchData = function(service, parameters, callback) {
 }
 ```
 
-### Promises
-JavaScript, asynchronous beauty it is, relies heavily on [Promises](https://spin.atomicobject.com/2016/02/16/how-javascript-promises-work/). We'll explain to you what those are. As a reminder, they work like this:
-```js
-api.fetchData('location.name', {
-  input: "rosenthaler",
-  format: "json",
-  accessId: "ACCESSID"
-}, function (response) {
-  console.log(response);
-});
-```
-Calling `.then(responseHandler)` on a Promise will let the Promise know it should run the `responseHandler` function once it has your data. Calling `.catch(errorHandler)` lets the Promise know it should run the `errorHandler` function if anything goes wrong. You don't need `catch()`, but handling errors is good style 😎. 
-
+# Examples
 ## Finding stops
 You can find stops by searching their name:
 ### Request
