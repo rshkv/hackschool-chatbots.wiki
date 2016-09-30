@@ -20,9 +20,13 @@ api.getStations('rosenthaler')  // This returns a Promise
 ### Promises
 JavaScript, asynchronous beauty it is, relies heavily on [Promises](https://spin.atomicobject.com/2016/02/16/how-javascript-promises-work/). We'll explain to you what those are. As a reminder, they work like this:
 ```js
-api.getStations('rosenthaler')
-    .then(response => console.log(response))
-    .catch(error => console.error(error))
+api.fetchData('location.name', {
+  input: "rosenthaler",
+  format: "json",
+  accessId: "ACCESSID"
+}, function (response) {
+  console.log(response);
+});
 ```
 Calling `.then(responseHandler)` on a Promise will let the Promise know it should run the `responseHandler` function once it has your data. Calling `.catch(errorHandler)` lets the Promise know it should run the `errorHandler` function if anything goes wrong. You don't need `catch()`, but handling errors is good style 😎. 
 
