@@ -40,7 +40,7 @@ var query = 'rosenthaler'
 fetchData("location.name", {
     format: "json",
     input: "rosenthaler",
-    accessId: "hackerstolz-01102016",
+    accessId: "ACCESSID",
     type: "S"
   },
   function(body) {
