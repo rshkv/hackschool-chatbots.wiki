@@ -7,14 +7,29 @@ For anything to work, you need an access id. You'll get it by solving a challeng
 //                baseUrl                                  +  serviceName
 var requestUrl = "http://demo.hafas.de/openapi/vbb-proxy/" + "location.name" 
 //       urlParameters
-+ "?" + "format=json&input=innsbrucker&accessId=ACCESSID&type=S";
++ "?" + "format=json&input=innsbrucker&accessId=ACCESSID&type=S&";
 ```
 
-### API
-[VBB](http://vbb.de) thankfully provided access to their API. We provided a node module in which we wrote a couple of functions that call the API for you. Before you do anything, make sure you follow the installation instructions (getting node and the packages). Once done, you're good to go:
+## API
+[VBB](http://vbb.de) thankfully provided access to their API. We're going to build a little function to use it. Note, that `queryString` is a function that you will write yourself.
 ```js
-var api = require('./api.js')
-api.getStations('rosenthaler')  // This returns a Promise
+var fetchData = exports.fetchData = function(service, parameters, callback) {
+  // Build the request URL
+  var url = baseUrl + service + "?" + queryString(parameters);
+  // Request the URL
+  request(url, function(error, response, body) {
+    // If the request was successful, there is no error
+    // and the status code is 200
+    if (!error && response.statusCode == 200) {
+      // Call the callback function provided from outside 
+      // with the reponse body as argument
+      callback(body);
+    }
+    // If something was wrong, print the status code,
+    // we can then check https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+    console.log(response.statusCode);
+  });
+}
 ```
 
 ### Promises
