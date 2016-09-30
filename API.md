@@ -34,12 +34,18 @@ var fetchData = function(service, parameters, callback) {
 
 # Examples
 ## Finding stops
-You can find stops by searching their name:
 ### Request
 ```js
 var query = 'rosenthaler'
-api.getStations(query)
-    .then(response => console.log(response))
+fetchData("location.name", {
+    format: "json",
+    input: "rosenthaler",
+    accessId: "hackerstolz-01102016",
+    type: "S"
+  },
+  function(body) {
+    console.log(body);
+  });
 ```
 ### Response
 ```json
