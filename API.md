@@ -100,9 +100,16 @@ fetchData("location.name", {
 To get a stop's departures you need its id. In the response above you can see that _Rosenthaler Platz_ has the id `A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@`.
 ### Request
 ```js
-var id = 'A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@'
-api.getDepartures(id)
-    .then(response => console.log(response))
+var id = 'A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@';
+fetchData("departureBoard", {
+    format: "json",
+    id: "A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@",
+    accessId: "ACCESSID",
+    type: "S"
+  },
+  function(body) {
+    console.log(body);
+  });
 ```
 ### Response
 ```json
@@ -212,8 +219,16 @@ If you want to get trips from one place to another, you need two ids. How to get
 ```js
 var originId = 'A=1@O=S+U Innsbrucker Platz (Berlin)@X=13342877@Y=52478099@U=86@L=009054105@B=1@V=3.9,@p=1474013583@'
 var destId = 'A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@'
-api.getTrips(originId, destId)
-    .then(response => console.log(response))
+fetchData("departureBoard", {
+    format: "json",
+    originId: "A=1@O=S+U Innsbrucker Platz (Berlin)@X=13342877@Y=52478099@U=86@L=009054105@B=1@V=3.9,@p=1474013583@",
+    destId: "A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@",
+    accessId: "ACCESSID",
+    type: "S"
+  },
+  function(body) {
+    console.log(body);
+  });
 ```
 ### Response
 ```json
