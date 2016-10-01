@@ -221,8 +221,8 @@ var originId = 'A=1@O=S+U Innsbrucker Platz (Berlin)@X=13342877@Y=52478099@U=86@
 var destId = 'A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@'
 fetchData("departureBoard", {
     format: "json",
-    originId: "A=1@O=S+U Innsbrucker Platz (Berlin)@X=13342877@Y=52478099@U=86@L=009054105@B=1@V=3.9,@p=1474013583@",
-    destId: "A=1@O=U Rosenthaler Platz (Berlin)@X=13401397@Y=52529778@U=86@L=009100023@B=1@V=3.9,@p=1474013583@",
+    originId: originId,
+    destId: destId,
     accessId: "ACCESSID",
     type: "S"
   },
